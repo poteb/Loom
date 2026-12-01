@@ -13,9 +13,10 @@ The live instance at `loom.3dbox.dk` was taken offline the same day: the compose
 the server is down (no containers, port 3100 closed). Kept on the server: the database volume
 `loom_pgdata`, the dumps in `~/backups/loom` (the last one is
 `loom-final-20261201T143313Z.sql.gz`, taken after the app stopped), the checkout in
-`/root/git/Loom` and the `loom-live` images. Left for Paw to decide: the Caddy site file
-`/root/caddy-sites/loom.caddy` (while it stays, the address answers 502), the `loom` DNS record,
-and whether to delete the data, the checkout and the images.
+`/root/git/Loom` and the `loom-live` images. On Paw's word the Caddy site file was moved out of the
+shop's Caddy to `/root/caddy-sites-disabled/loom.caddy` and Caddy was reloaded, so the address no
+longer answers. Left for Paw to decide: the `loom` DNS record, and whether to delete the data, the
+checkout and the images.
 
 ## North-star scenario (Paw, 2026-09-12)
 
