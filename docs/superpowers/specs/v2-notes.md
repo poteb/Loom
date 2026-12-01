@@ -4,6 +4,20 @@ Running list of ideas and deferred items for the next version. v1 spec:
 [2026-09-10-loom-v1-design.md](2026-09-10-loom-v1-design.md). Add to this file rather than to
 chat/memory so every machine and account sees the same list.
 
+## Project closed (Paw, 2026-12-01)
+
+Paw: "Take Loom offline on the Hetzner server. The project is dead." Nothing below is planned work
+any more; it stays as a record.
+
+The live instance at `loom.3dbox.dk` was taken offline the same day: the compose project `loom` on
+the server is down (no containers, port 3100 closed). Kept on the server: the database volume
+`loom_pgdata`, the dumps in `~/backups/loom` (the last one is
+`loom-final-20261201T143313Z.sql.gz`, taken after the app stopped), the checkout in
+`/root/git/Loom` and the `loom-live` images. On Paw's word the Caddy site file was moved out of the
+shop's Caddy to `/root/caddy-sites-disabled/loom.caddy` and Caddy was reloaded, so the address no
+longer answers. Left for Paw to decide: the `loom` DNS record, and whether to delete the data, the
+checkout and the images.
+
 ## North-star scenario (Paw, 2026-09-12)
 
 A **Weave is a working session**: for example "Loom v1 review + channel fixes, 2026-09-11/12", with
